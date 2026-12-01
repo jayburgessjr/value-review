@@ -1,0 +1,4 @@
+- Is my product worth building? Here's the link:
+- Run a prospect edition value audit on this website:
+- Which of my three offers deserves my next hour?
+- A bigger competitor outspends us. How do we win?
