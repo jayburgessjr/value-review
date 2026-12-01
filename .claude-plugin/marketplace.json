@@ -1,0 +1,33 @@
+{
+  "name": "value-review",
+  "owner": {
+    "name": "Revuity Systems",
+    "url": "https://revuitysystems.com"
+  },
+  "metadata": {
+    "description": "A consulting-grade value audit for any product, site, offer or idea: is it worth building or selling, what caps the money, and what to do next. Delivers a charted report, a deck and a build-ready plan.",
+    "version": "48.0.0"
+  },
+  "plugins": [
+    {
+      "name": "value-review",
+      "source": "./plugins/value-review",
+      "description": "A consulting-grade value audit for any product, site, offer or idea: is it worth building or selling, what caps the money, and what to do next. Delivers a charted report, a deck and a build-ready plan.",
+      "version": "48.0.0",
+      "author": {
+        "name": "Revuity Systems",
+        "url": "https://revuitysystems.com"
+      },
+      "homepage": "https://revuitysystems.com",
+      "license": "CC-BY-NC-ND-4.0",
+      "keywords": [
+        "strategy",
+        "consulting",
+        "value",
+        "audit",
+        "pricing",
+        "go-to-market"
+      ]
+    }
+  ]
+}
